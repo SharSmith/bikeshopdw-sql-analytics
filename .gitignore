@@ -1,0 +1,12 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+
+# SQL tool artifacts (optional)
+*.log
+
+# Outputs
+outputs/
